@@ -1,0 +1,7 @@
+<tokens>
+    <token type="IDENT">a</token>
+    <token type="PLUS">+</token>
+    <token type="IDENT">b</token>
+    <token type="MULTIPLY">*</token>
+    <token type="IDENT">c</token>
+</tokens>
